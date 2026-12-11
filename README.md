@@ -10,23 +10,25 @@ This repository contains an exploratory spatial analysis of land surface tempera
 
 US urban area boundaries were obtained from the [U.S. Census Bureau's 2026 TIGER/Line Shapefiles](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html).
 
-The LA28 facilities dataset was accesed thrugh EDS 220 google drive. 
+The LA28 facilities dataset was accessed through EDS 220 [Google Drive](https://drive.google.com/drive/u/1/folders/1USqhiMLyN8GE05B8WJmHabviJGnmAsLP).
 
 Landsat Collection 2 Level 2 surface temperature data were accessed remotely through the [Microsoft Planetary Computer catalog](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
 
 **Data Organization**
 
-    la-urban-heat-olympics/
-    ├── README.md
-    ├── la-urban-heat-olympics.ipynb
-    ├── .gitignore
-    └── data/
-        ├── tl_2026_us_uac20.zip
-        └── la28-facilities.csv
+```         
+la-urban-heat-olympics/
+├── README.md
+├── la-urban-heat-olympics.ipynb
+├── .gitignore
+└── data/
+    ├── tl_2026_us_uac20.zip
+    └── la28-facilities.csv
+```
 
 **Libraries:**
 
-```python
+``` python
 import os
 import contextily as ctx
 import geopandas as gpd
@@ -62,12 +64,12 @@ Master of Environmental Data Science (MEDS), UC Santa Barbara
 
 ## References
 
-[1] U.S. Census Bureau. (2026). *2026 TIGER/Line shapefiles: 2020 Census urban areas* [Data set]. (https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html)
+\[1\] U.S. Census Bureau. (2026). *2026 TIGER/Line shapefiles: 2020 Census urban areas* \[Data set\]. (https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html)
 
-[2] *LA28 facilities* EDS 220 course materials. Galaz García, C. (2026). EDS 220: Working with environmental datasets. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+\[2\] *LA28 facilities* EDS 220 course materials. Galaz García, C. (2026). EDS 220: Working with environmental datasets. Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
 
-[3] Earth Resources Observation and Science (EROS) Center. (2020). *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2* [Data set]. U.S. Geological Survey. (https://doi.org/10.5066/P9OGBGM6)
+\[3\] Earth Resources Observation and Science (EROS) Center. (2020). *Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2* \[Data set\]. U.S. Geological Survey. (https://doi.org/10.5066/P9OGBGM6)
 
-[4] Microsoft Planetary Computer. *Landsat Collection 2 Level-2*. (https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2)
+\[4\] Microsoft Planetary Computer. *Landsat Collection 2 Level-2*. (https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2)
 
-[5] Esri. (n.d.). *World Imagery* [Basemap]. (https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
+\[5\] Esri. (n.d.). *World Imagery* \[Basemap\]. (https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
