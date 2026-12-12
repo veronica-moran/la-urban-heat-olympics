@@ -1,6 +1,6 @@
 # Examining Surface Temperatures Around LA 2028 Olympic Facilities
 
-![Rio Olympics. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](Olympics.jpg){width=90%}
+![Rio Olympics. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](images/Olympics.jpg){width=90%}
 
 ## Purpose
 
@@ -23,9 +23,10 @@ la-urban-heat-olympics/
 ├── README.md
 ├── la-urban-heat-olympics.ipynb
 ├── .gitignore
-└── data/
-    ├── tl_2026_us_uac20.zip
-    └── la28-facilities.csv
+├── data/
+│   ├── tl_2026_us_uac20.zip
+│   └── la28-facilities.csv
+└── images/
 ```
 
 **Libraries:**
