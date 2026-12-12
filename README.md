@@ -1,5 +1,7 @@
 # Examining Surface Temperatures Around LA 2028 Olympic Facilities
 
+![Rio Olympics. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](Olympics.jpg){width=90%}
+
 ## Purpose
 
 This repository contains an exploratory spatial analysis of land surface temperatures surrounding 19 facilities that will be used during the 2028 Los Angeles Olympic and Paralympic Games. Landsat 8 surface temperature data were used to calculate mean surface temperatures within 500 meters of each facility and compare them to the Los Angeles urban area average. The analysis maps and compares these temperature differences to identify facilities that may benefit from heat mitigation efforts.
@@ -73,3 +75,5 @@ Master of Environmental Data Science (MEDS), UC Santa Barbara
 \[4\] Microsoft Planetary Computer. *Landsat Collection 2 Level-2*. (https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2)
 
 \[5\] Esri. (n.d.). *World Imagery* \[Basemap\]. (https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
+
+Image: [Rio 2016](https://commons.wikimedia.org/wiki/File:Rio_2016._a33_29_(28872581796).jpg) by Jonas de Carvalho, licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons.*
