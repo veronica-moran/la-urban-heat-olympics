@@ -1,6 +1,6 @@
 # Examining Surface Temperatures Around LA 2028 Olympic Facilities
 
-![Rio Olympics. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](images/Olympics.jpg){width=90%}
+![Rio Olympics. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palisades_Playa_Vista.jpg)](images/olympics.jpg){width=90%}
 
 ## Purpose
 
